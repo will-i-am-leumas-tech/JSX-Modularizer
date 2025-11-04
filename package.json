@@ -1,0 +1,43 @@
+{
+  "name": "jsx-slicer",
+  "version": "0.1.0",
+  "description": "A command-line tool that automatically refactors large React components into smaller, reusable pieces. It uses AST analysis to safely extract JSX, find duplicate blocks, and infer props without using AI.",
+  "keywords": [
+    "react",
+    "jsx",
+    "refactor",
+    "modularize",
+    "split",
+    "component",
+    "codemod",
+    "ast",
+    "automation",
+    "cli"
+  ],
+  "author": "Leumas Tech LLC",
+  "license": "MIT",
+  "homepage": "https://github.com/your-username/jsx-slicer#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/jsx-slicer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/jsx-slicer/issues"
+  },
+  "type": "module",
+  "bin": {
+    "jsx-slicer": "bin/jsx-slicer.mjs"
+  },
+  "scripts": {
+    "start": "node bin/jsx-slicer.mjs --help",
+    "test": "node bin/jsx-slicer.mjs --dry-run example/Input.jsx --out ./out"
+  },
+  "dependencies": {
+    "@babel/generator": "^7.28.3",
+    "@babel/parser": "^7.28.4",
+    "@babel/traverse": "^7.28.4",
+    "@babel/types": "^7.28.4",
+    "commander": "^12.1.0",
+    "prettier": "^3.6.2"
+  }
+}
