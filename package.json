@@ -16,13 +16,13 @@
   ],
   "author": "Leumas Tech LLC",
   "license": "MIT",
-  "homepage": "https://github.com/your-username/jsx-slicer#readme",
+  "homepage": "https://leumas.tech",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/your-username/jsx-slicer.git"
+    "url": "git+https://github.com/Leumas-Tech/jsxSlicer.git"
   },
   "bugs": {
-    "url": "https://github.com/your-username/jsx-slicer/issues"
+    "url": "https://github.com/Leumas-Tech/jsxSlicer/issues"
   },
   "type": "module",
   "bin": {
